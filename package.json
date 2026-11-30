@@ -1,0 +1,38 @@
+{
+  "name": "form4562-macrs-depreciation-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for 2026 IRS Form 4562 (Parts I–VI), IRS Pub. 946 MACRS Tables A-1 through A-7a, automatic 40% Mid-Quarter Convention test, Section 179 ($2.56M / $4.09M) & 100% Bonus Depreciation, §280F luxury auto caps, Book-vs-Tax ASC 740 DTL, §1245/§1250 disposal recapture, and balanced QBO/Xero/NetSuite ERP journal entries.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "form4562-macrs": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "form-4562",
+    "macrs",
+    "depreciation",
+    "section-179",
+    "bonus-depreciation",
+    "fixed-assets",
+    "irs",
+    "accounting",
+    "nodejs",
+    "cli"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://depreciation.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/form4562-macrs-depreciation-cli.git"
+  }
+}
